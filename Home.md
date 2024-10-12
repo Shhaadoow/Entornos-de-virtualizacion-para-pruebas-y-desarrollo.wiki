@@ -15,3 +15,7 @@
 ### Con Docker, puede utilizar los contenedores como máquinas virtuales muy livianas y modulares, y obtiene la flexibilidad necesaria para crearlos, implementarlos, copiarlos y trasladarlos de un entorno a otro, lo cual le permite [optimizar las aplicaciones para la nube](https://www.redhat.com/es/topics/cloud-native-apps).
 
 # Bibliografía:
+
+### Arsys. (s. f.). Entornos de desarrollo basados en virtualización: Problemas, soluciones y ventajas. https://www.arsys.es/blog/entornos-desarrollo-virtualizacion Limones, E. (2021, 5 mayo). Virtualización: Qué es, para qué sirve y ventajas.
+### OpenWebinars.net. https://openwebinars.net/blog/virtualizacion-que-es-para-que-sirve-y-ventajas/ 
+### ¿Qué es Docker y cómo funciona? Ventajas de los contenedores Docker. (s. f.). https://www.redhat.com/es/topics/containers/what-is-docker
