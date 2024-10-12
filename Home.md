@@ -7,6 +7,8 @@
 
 ### El término "Docker" se aplica a diferentes conceptos, entre los que se incluyen un proyecto de la comunidad open source y sus herramientas; Docker Inc., la principal empresa promotora del proyecto; y las herramientas que la empresa respalda formalmente. El hecho de que las tecnologías y la compañía compartan el mismo nombre puede ser confuso.
 
+### ![image](https://github.com/user-attachments/assets/e1966fbb-fbd8-4e7a-acf1-ea066927da96)
+
 ### Esto es lo que debe saber:
 
 ### El sistema de software de TI llamado "Docker" es la tecnología de organización en contenedores que posibilita la creación y el uso de los [contenedores de Linux®](https://www.redhat.com/es/topics/containers-v1-old).
